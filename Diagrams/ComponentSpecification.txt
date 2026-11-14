@@ -1,10 +1,10 @@
-4BitRS: Simple right shift register of 4 bits. (Used for Divisor)
+RS4Bit: Simple right shift register of 4 bits. (Used for Divisor)
     INPUT_4: loadVal
     INPUT: load
     INPUT: rShift
     OUTPUT_4: outputVal
 
-8BitRS: Advanced right shift register with additional features. (Used for Dividend)
+RS4Bit: Advanced right shift register with additional features. (Used for Dividend)
     INPUT_4: inputVal
     INPUT_8: loadVal
     INPUT: load
@@ -19,7 +19,7 @@
     load -> stored loadVal (syncronous)
     rShift -> right shifts the stored value.
 
-4BitLS: Simple left shift register of 4-bits, with an additional counter bit. (Used for Quotient)
+LS4Bit: Simple left shift register of 4-bits, with an additional counter bit. (Used for Quotient)
     INPUT: reset
     INPUT: lShift0
     INPUT: lShift1
