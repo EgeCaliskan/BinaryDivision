@@ -1,19 +1,20 @@
-RS4Bit: Simple right shift register of 4 bits. (Used for Divisor)
+RS8Bit: Simple right shift register of 8 bits. (Used for Divisor)
     INPUT_4: loadVal
     INPUT: load
     INPUT: rShift
     OUTPUT_4: outputVal
 
-RS4Bit: Advanced right shift register with additional features. (Used for Dividend)
-    INPUT_4: inputVal
-    INPUT_8: loadVal
+ARS4Bit: Advanced right shift register with additional features. (Used for Dividend)
+    INPUT_8: inputVal
+    INPUT_4: loadVal
     INPUT: load
     INPUT: rShift
     INPUT: subtract
-    OUTPUT_8: outputVal
+    OUTPUT_4: outputVal
     OUTPUT: checkGEQ
 
     --- FUNCTIONALITY ---
+
     IF subtract high -> subtract inputVal from stored value, then store the result.
     checkGEQ Output -> 1 if stored value >= inputVal, 0 otherwise.
     load -> stored loadVal (syncronous)
